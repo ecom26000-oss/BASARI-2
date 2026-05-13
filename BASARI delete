@@ -1,0 +1,69 @@
+delete-account.html<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BASARI - طلب حذف الحساب</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            direction: rtl;
+            background: #f5f5f5;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        h1 { color: #1e7a6c; margin-bottom: 10px; }
+        .subtitle { color: #555; border-bottom: 1px solid #eee; padding-bottom: 15px; margin-bottom: 25px; }
+        h2 { color: #0f4c5c; margin-top: 25px; }
+        p, li { line-height: 1.6; color: #333; }
+        .note { background: #e8f4f1; padding: 15px; border-radius: 12px; margin: 20px 0; }
+        .email { direction: ltr; text-align: left; background: #f0f0f0; padding: 8px; border-radius: 8px; font-family: monospace; }
+        .footer { margin-top: 30px; font-size: 0.8em; color: #888; text-align: center; }
+        @media (max-width: 600px) { .container { padding: 20px; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔐 BASARI</h1>
+        <div class="subtitle">طلب حذف الحساب والبيانات</div>
+
+        <p>نحن في <strong>تطبيق BASARI</strong> نحترم خصوصية بياناتك ونمنحك التحكم الكامل فيها. يمكنك طلب حذف حسابك بالكامل وجميع البيانات المرتبطة به باتباع التعليمات أدناه.</p>
+
+        <h2>📋 الخطوات المطلوبة لحذف حسابك</h2>
+        <ol>
+            <li>أرسل بريداً إلكترونياً إلى عنوان الدعم من البريد الإلكتروني المرتبط بحسابك.</li>
+            <li>اكتب في موضوع البريد: <strong>"طلب حذف حساب BASARI"</strong>.</li>
+            <li>اذكر عنوان البريد الإلكتروني الخاص بحسابك داخل الرسالة.</li>
+        </ol>
+
+        <h2>✉️ عنوان البريد الإلكتروني لإرسال طلب الحذف</h2>
+        <div class="email">📧 support@basari.com</div>
+
+        <h2>🗑️ البيانات التي سيتم حذفها</h2>
+        <p>عند حذف حسابك، سيتم حذف جميع البيانات المرتبطة به بشكل دائم، بما في ذلك:</p>
+        <ul>
+            <li>البريد الإلكتروني للمستخدم (إذا تم تسجيله).</li>
+            <li>سجل قياسات حدة البصر.</li>
+            <li>تقدم التمارين والإنجازات.</li>
+            <li>أي إعدادات أو تفضيلات شخصية.</li>
+        </ul>
+
+        <div class="note">
+            <strong>⏳ فترة الحذف:</strong> سيتم حذف البيانات خلال <strong>30 يوماً</strong> من تاريخ استلام طلبك المؤكد. لا نحتفظ بنسخ احتياطية للبيانات المحذوفة.
+        </div>
+
+        <div class="footer">
+            © 2026 تطبيق BASARI - جميع الحقوق محفوظة<br>
+            هذا الرابط مخصص لطلبات حذف الحساب فقط.
+        </div>
+    </div>
+</body>
+</html>
